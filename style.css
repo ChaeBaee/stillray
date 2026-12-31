@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font: 16px/1.5 system-ui;
+  background: var(--bg);
+  color: var(--fg);
+}
+main {
+  max-width: 1220px;
+  margin: auto;
+  padding: 0 5vw 40px;
+}
+header,
+footer,
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header {
+  padding: 25px 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: 750;
+  font-size: 23px;
+  letter-spacing: -1px;
+}
+small,
+footer,
+.tag {
+  font: 12px/1.6 monospace;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+a {
+  color: inherit;
+}
+h1 {
+  font-size: clamp(36px, 5vw, 68px);
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+  margin: 34px 0 12px;
+}
+p {
+  margin: 0 0 24px;
+  opacity: 0.82;
+}
+section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 24px;
+  align-items: center;
+}
+canvas {
+  display: block;
+  width: 100%;
+  border-radius: 14px;
+}
+aside {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+}
+label {
+  display: block;
+  margin: 16px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+input,
+select,
+button,
+textarea {
+  font: inherit;
+  accent-color: var(--accent);
+  width: 100%;
+  margin: 6px 0;
+  cursor: pointer;
+}
+button,
+select {
+  background: var(--bg);
+  color: inherit;
+  padding: 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font-weight: 600;
+}
+button:hover,
+select:hover {
+  border-color: var(--accent);
+}
+.primary {
+  background: var(--accent);
+  color: var(--ink);
+  border-color: transparent;
+}
+.row > * {
+  flex: 1;
+}
+footer {
+  margin-top: 30px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+output {
+  float: right;
+}
+@media (max-width: 820px) {
+  section {
+    grid-template-columns: 1fr;
+  }
+  header {
+    padding: 16px 0;
+  }
+  h1 {
+    margin-top: 22px;
+  }
+  section {
+    gap: 14px;
+  }
+}
+body {
+  --bg: #ebe9e7;
+  --fg: #231e20;
+  --line: #ccc7c4;
+  --panel: #faf9f7;
+  --accent: #a83919;
+  --ink: white;
+}
+header:before {
+  content: "";
+  width: 25px;
+  height: 25px;
+  background: linear-gradient(135deg, #ffa370, #8e230b);
+  border-radius: 50%;
+}
+header {
+  justify-content: start;
+}
+header small {
+  margin-left: auto;
+}
+h1 {
+  font-weight: 500;
+}
+canvas {
+  box-shadow: 0 15px 30px #37211920;
+}
+input {
+  margin: 18px 0;
+}

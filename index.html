@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Stillray — CPU ray tracer</title>
+    <meta
+      name="description"
+      content="Move the sun, shift the palette, and watch the reflections change."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>Stillray<small>CPU ray tracer</small></header>
+      <h1>Light study No. 01</h1>
+      <p>Move the sun, shift the palette, and watch the reflections change.</p>
+      <section>
+        <canvas
+          id="art"
+          width="960"
+          height="720"
+          aria-label="Rendered sphere composition"
+        ></canvas>
+        <aside>
+          <small>Scene settings</small
+          ><label
+            >Material palette<select id="palette">
+              <option>Apricot dusk</option>
+              <option>Glacier</option>
+              <option>Pistachio</option>
+            </select></label
+          ><label
+            >Sun direction<output id="angle"></output
+            ><input
+              type="range"
+              min="-85"
+              max="85"
+              value="-50"
+              id="sun" /></label
+          ><label
+            >Reflectivity<output id="shine"></output
+            ><input
+              type="range"
+              min="0"
+              max="95"
+              value="40"
+              id="mirror" /></label
+          ><button id="save" class="primary">Export image ↓</button
+          ><button id="reset">Restore defaults</button>
+        </aside>
+      </section>
+      <footer>
+        <span id="status" role="status"></span
+        ><a href="https://github.com/ChaeBaee/stillray">View source ↗</a>
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
