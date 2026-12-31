@@ -34,5 +34,3 @@ npx --yes serve .
 Open the local URL printed by the server. The app uses native JavaScript modules and has no runtime dependencies. Changes stay in the current tab and disappear on refresh.
 
 The math and tests live in `engine.js` and `engine.test.js`. Start with `app.js` for browser controls and canvas updates.
-
-Inspired by [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x).
